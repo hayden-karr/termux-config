@@ -8,7 +8,6 @@ local languages = {
 	"lua",
 	"python",
 	"rust",
-	"typst",
 	"toml",
 	"vim",
 	"vimdoc",
@@ -18,29 +17,8 @@ local languages = {
 -- TREESITTER SETUP
 -- ============================================================================
 
-require("nvim-treesitter.configs").setup({
-	-- Install languages
+require("nvim-treesitter").setup({
 	ensure_installed = languages,
-	auto_install = true,
-	sync_install = false,
-
-	highlight = {
-		enable = true,
-		additional_vim_regex_highlighting = false,
-	},
-
-	indent = {
-		enable = true,
-	},
-
-	-- Smart selection
-	incremental_selection = {
-		enable = true,
-		keymaps = {
-			init_selection = "<CR>",
-			node_incremental = "<CR>",
-			node_decremental = "<BS>",
-			scope_incremental = "<TAB>",
-		},
-	},
+	highlight = { enable = true },
+	indent = { enable = true },
 })

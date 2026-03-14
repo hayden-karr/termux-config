@@ -459,10 +459,6 @@ map({ "n", "t" }, "<c-/>", function()
 end, { desc = "Toggle Terminal" })
 --]]
 
-map("n", "<c-_>", function()
-    Snacks.terminal()
-end, { desc = "which_key_ignore" })
-
 map("n", "<leader>cR", function()
     Snacks.rename.rename_file()
 end, { desc = "Rename File" })
@@ -572,7 +568,7 @@ end, { desc = "Toggle Flash Search" })
 
 -- map({ "n", "t" }, "<leader><c-/>", "<cmd>ToggleTerm<cr>")
 
-map({ "n", "t" }, "<c-/>", function()
+map({ "n", "t" }, "<c-_>", function()
     return _G.smart_terminal_toggle()
 end)
 
